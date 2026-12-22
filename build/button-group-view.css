@@ -1,0 +1,133 @@
+.plexblocks-button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--plexblocks-button-group-gap, 12px);
+}
+
+.plexblocks-button-group--no-wrap {
+  flex-wrap: nowrap;
+}
+
+.plexblocks-button-group--column {
+  flex-direction: column;
+}
+
+.plexblocks-button-group--align-center {
+  justify-content: center;
+}
+
+.plexblocks-button-group--align-right {
+  justify-content: flex-end;
+}
+
+.plexblocks-button-group--align-space-between {
+  justify-content: space-between;
+}
+
+.plexblocks-button-group--equal-width > .wp-block-plexblocks-button-item,
+.plexblocks-button-group--equal-width > .plexblocks-button-item {
+  flex: 1 1 0;
+}
+
+.plexblocks-button-group--equal-width .plexblocks-button-item {
+  width: 100%;
+}
+
+.plexblocks-button-group--connected {
+  gap: 0;
+}
+
+.plexblocks-button-group--connected .plexblocks-button-item {
+  border-radius: 0;
+}
+
+.plexblocks-button-group--connected > .wp-block-plexblocks-button-item:first-child .plexblocks-button-item,
+.plexblocks-button-group--connected > .plexblocks-button-item:first-child {
+  border-top-left-radius: var(--plexblocks-button-radius, 999px);
+  border-bottom-left-radius: var(--plexblocks-button-radius, 999px);
+}
+
+.plexblocks-button-group--connected > .wp-block-plexblocks-button-item:last-child .plexblocks-button-item,
+.plexblocks-button-group--connected > .plexblocks-button-item:last-child {
+  border-top-right-radius: var(--plexblocks-button-radius, 999px);
+  border-bottom-right-radius: var(--plexblocks-button-radius, 999px);
+}
+
+.plexblocks-button-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  padding: var(--plexblocks-button-padding-y, 12px)
+    var(--plexblocks-button-padding-x, 20px);
+  border: var(--plexblocks-button-border-width, 1px) solid
+    var(--plexblocks-button-border, #111827);
+  border-radius: var(--plexblocks-button-radius, 999px);
+  background: var(--plexblocks-button-bg, #111827);
+  color: var(--plexblocks-button-text, #ffffff);
+  font-size: var(--plexblocks-button-font-size, 16px);
+  font-weight: var(--plexblocks-button-font-weight, 600);
+  box-shadow: var(--plexblocks-button-shadow, none);
+  text-decoration: none;
+  box-sizing: border-box;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.plexblocks-button-item:hover,
+.plexblocks-button-item:focus {
+  background: var(--plexblocks-button-hover-bg, #1f2937);
+  color: var(--plexblocks-button-hover-text, #ffffff);
+}
+
+.plexblocks-button-item--outline {
+  background: transparent;
+}
+
+.plexblocks-button-item--ghost {
+  background: transparent;
+  border-color: transparent;
+}
+
+.plexblocks-button-item--small {
+  --plexblocks-button-font-size: 14px;
+  --plexblocks-button-padding-y: 10px;
+  --plexblocks-button-padding-x: 16px;
+}
+
+.plexblocks-button-item--large {
+  --plexblocks-button-font-size: 18px;
+  --plexblocks-button-padding-y: 14px;
+  --plexblocks-button-padding-x: 24px;
+}
+
+.plexblocks-button-item.is-full-width {
+  width: 100%;
+}
+
+.plexblocks-button-item__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plexblocks-button-item__icon svg {
+  width: var(--plexblocks-button-icon-size, 16px);
+  height: var(--plexblocks-button-icon-size, 16px);
+  display: block;
+}
+
+@media (max-width: 781px) {
+  .plexblocks-button-group--stack-mobile {
+    flex-direction: column;
+  }
+
+  .plexblocks-button-group--stack-mobile > .wp-block-plexblocks-button-item,
+  .plexblocks-button-group--stack-mobile > .plexblocks-button-item,
+  .plexblocks-button-group--stack-mobile .plexblocks-button-item {
+    width: 100%;
+  }
+}

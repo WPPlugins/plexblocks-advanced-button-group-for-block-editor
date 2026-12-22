@@ -1,0 +1,58 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plexblocks/button-item",
+  "version": "1.0.0",
+  "title": "Button Item",
+  "category": "plexblocks",
+  "parent": ["plexblocks/button-group"],
+  "icon": "button",
+  "description": "Individual button inside a PlexBlocks button group.",
+  "keywords": ["button", "cta", "plexblocks"],
+  "textdomain": "plexblocks-advanced-button-group-for-block-editor",
+  "supports": {
+    "anchor": false,
+    "html": false,
+    "reusable": false
+  },
+  "attributes": {
+    "designPreset": { "type": "string", "default": "solid" },
+    "label": { "type": "string", "default": "Click here" },
+    "url": { "type": "string", "default": "" },
+    "variant": { "type": "string", "default": "fill" },
+    "size": { "type": "string", "default": "medium" },
+    "fullWidth": { "type": "boolean", "default": false },
+    "iconName": { "type": "string", "default": "" },
+    "iconPosition": { "type": "string", "default": "left" },
+    "openInNewTab": { "type": "boolean", "default": false },
+    "relNoFollow": { "type": "boolean", "default": false },
+    "relSponsored": { "type": "boolean", "default": false },
+    "backgroundColor": { "type": "string", "default": "#111827" },
+    "textColor": { "type": "string", "default": "#ffffff" },
+    "borderColor": { "type": "string", "default": "#111827" },
+    "hoverBackgroundColor": { "type": "string", "default": "#1f2937" },
+    "hoverTextColor": { "type": "string", "default": "#ffffff" },
+    "borderRadius": { "type": "number", "default": 999 },
+    "borderWidth": { "type": "number", "default": 1 },
+    "fontSize": { "type": "number", "default": 16 },
+    "fontWeight": { "type": "number", "default": 600 },
+    "paddingY": { "type": "number", "default": 12 },
+    "paddingX": { "type": "number", "default": 20 },
+    "iconSize": { "type": "number", "default": 16 },
+    "boxShadow": { "type": "string", "default": "" }
+  },
+  "example": {
+    "attributes": {
+      "designPreset": "solid",
+      "label": "Get Started",
+      "variant": "fill",
+      "size": "medium",
+      "iconName": "arrow-right",
+      "iconPosition": "right"
+    },
+    "viewportWidth": 320
+  },
+  "editorScript": "file:../../build/button-group.js",
+  "editorStyle": "file:../../build/button-group.css",
+  "style": "file:../../build/button-group-view.css"
+}

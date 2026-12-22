@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plexblocks/button-group",
+  "version": "1.0.0",
+  "title": "Button Group",
+  "category": "plexblocks",
+  "icon": "button",
+  "description": "Create grouped CTA buttons with alignment, direction, and gap controls.",
+  "keywords": ["buttons", "cta", "group", "plexblocks"],
+  "textdomain": "plexblocks-advanced-button-group-for-block-editor",
+  "supports": {
+    "anchor": true,
+    "html": false
+  },
+  "attributes": {
+    "direction": { "type": "string", "default": "row" },
+    "alignment": { "type": "string", "default": "left" },
+    "gap": { "type": "number", "default": 12 },
+    "wrap": { "type": "boolean", "default": true },
+    "equalWidth": { "type": "boolean", "default": false },
+    "stackOnMobile": { "type": "boolean", "default": false },
+    "connected": { "type": "boolean", "default": false }
+  },
+  "example": {
+    "attributes": {
+      "direction": "row",
+      "alignment": "left",
+      "gap": 12,
+      "wrap": true,
+      "equalWidth": false,
+      "stackOnMobile": false,
+      "connected": false
+    },
+    "innerBlocks": [
+      {
+        "name": "plexblocks/button-item",
+        "attributes": {
+          "designPreset": "solid",
+          "label": "Start Free",
+          "iconName": "arrow-right"
+        }
+      },
+      {
+        "name": "plexblocks/button-item",
+        "attributes": {
+          "designPreset": "outline",
+          "variant": "outline",
+          "label": "View Demo",
+          "iconName": "play"
+        }
+      }
+    ],
+    "viewportWidth": 540
+  },
+  "editorScript": "file:../../build/button-group.js",
+  "editorStyle": "file:../../build/button-group.css",
+  "style": "file:../../build/button-group-view.css"
+}

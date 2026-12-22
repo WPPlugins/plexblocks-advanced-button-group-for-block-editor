@@ -1,0 +1,12 @@
+{
+  "name": "plexblocks-advanced-button-group-for-block-editor",
+  "version": "1.0.0",
+  "description": "PlexBlocks Advanced Button Group for Block Editor",
+  "scripts": {
+    "build": "node ../scripts/verify-build-assets.js",
+    "start": "node ../scripts/verify-build-assets.js --watch-not-configured"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0"
+  }
+}

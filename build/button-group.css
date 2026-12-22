@@ -1,0 +1,181 @@
+.plexblocks-button-group-editor,
+.plexblocks-button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--plexblocks-button-group-gap, 12px);
+}
+
+.plexblocks-button-group--no-wrap {
+  flex-wrap: nowrap;
+}
+
+.plexblocks-button-group--column {
+  flex-direction: column;
+}
+
+.plexblocks-button-group--align-center {
+  justify-content: center;
+}
+
+.plexblocks-button-group--align-right {
+  justify-content: flex-end;
+}
+
+.plexblocks-button-group--align-space-between {
+  justify-content: space-between;
+}
+
+.plexblocks-button-group--equal-width > .block-editor-inner-blocks,
+.plexblocks-button-group--equal-width > .block-editor-inner-blocks > .block-editor-block-list__layout,
+.plexblocks-button-group--equal-width > .block-editor-inner-blocks > .block-editor-block-list__layout > .wp-block,
+.plexblocks-button-group--equal-width > .wp-block-plexblocks-button-item,
+.plexblocks-button-group--equal-width > .plexblocks-button-item {
+  flex: 1 1 0;
+}
+
+.plexblocks-button-group--equal-width .plexblocks-button-item-editor,
+.plexblocks-button-group--equal-width .plexblocks-button-item {
+  width: 100%;
+}
+
+.plexblocks-button-group--connected {
+  gap: 0;
+}
+
+.plexblocks-button-group--connected .plexblocks-button-item-editor,
+.plexblocks-button-group--connected .plexblocks-button-item {
+  border-radius: 0;
+}
+
+.plexblocks-button-group--connected
+  > .block-editor-inner-blocks
+  > .block-editor-block-list__layout
+  > .wp-block:first-child
+  .plexblocks-button-item-editor,
+.plexblocks-button-group--connected > .wp-block-plexblocks-button-item:first-child .plexblocks-button-item,
+.plexblocks-button-group--connected > .plexblocks-button-item:first-child {
+  border-top-left-radius: var(--plexblocks-button-radius, 999px);
+  border-bottom-left-radius: var(--plexblocks-button-radius, 999px);
+}
+
+.plexblocks-button-group--connected
+  > .block-editor-inner-blocks
+  > .block-editor-block-list__layout
+  > .wp-block:last-child
+  .plexblocks-button-item-editor,
+.plexblocks-button-group--connected > .wp-block-plexblocks-button-item:last-child .plexblocks-button-item,
+.plexblocks-button-group--connected > .plexblocks-button-item:last-child {
+  border-top-right-radius: var(--plexblocks-button-radius, 999px);
+  border-bottom-right-radius: var(--plexblocks-button-radius, 999px);
+}
+
+.plexblocks-button-item-editor,
+.plexblocks-button-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  padding: var(--plexblocks-button-padding-y, 12px)
+    var(--plexblocks-button-padding-x, 20px);
+  border: var(--plexblocks-button-border-width, 1px) solid
+    var(--plexblocks-button-border, #111827);
+  border-radius: var(--plexblocks-button-radius, 999px);
+  background: var(--plexblocks-button-bg, #111827);
+  color: var(--plexblocks-button-text, #ffffff);
+  font-size: var(--plexblocks-button-font-size, 16px);
+  font-weight: var(--plexblocks-button-font-weight, 600);
+  box-shadow: var(--plexblocks-button-shadow, none);
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.plexblocks-button-item--outline {
+  background: transparent;
+}
+
+.plexblocks-button-item--ghost {
+  background: transparent;
+  border-color: transparent;
+}
+
+.plexblocks-button-item--small {
+  --plexblocks-button-font-size: 14px;
+  --plexblocks-button-padding-y: 10px;
+  --plexblocks-button-padding-x: 16px;
+}
+
+.plexblocks-button-item--large {
+  --plexblocks-button-font-size: 18px;
+  --plexblocks-button-padding-y: 14px;
+  --plexblocks-button-padding-x: 24px;
+}
+
+.plexblocks-button-item.is-full-width,
+.plexblocks-button-item-editor.is-full-width {
+  width: 100%;
+}
+
+.plexblocks-button-item__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plexblocks-button-item__icon svg {
+  width: var(--plexblocks-button-icon-size, 16px);
+  height: var(--plexblocks-button-icon-size, 16px);
+  display: block;
+}
+
+.plexblocks-button-item-editor__icon-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.plexblocks-button-item-editor__icon-option.components-button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  width: 100%;
+  min-height: 40px;
+}
+
+.plexblocks-button-item-editor__icon-option-preview {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.06);
+}
+
+.plexblocks-button-item-editor__icon-option-preview.is-empty {
+  font-size: 11px;
+}
+
+.plexblocks-button-item-editor__icon-option-preview svg {
+  width: 16px;
+  height: 16px;
+}
+
+.plexblocks-button-item-editor__icon-option-label {
+  font-size: 12px;
+}
+
+@media (max-width: 781px) {
+  .plexblocks-button-group--stack-mobile,
+  .plexblocks-button-group--stack-mobile .block-editor-block-list__layout {
+    flex-direction: column;
+  }
+
+  .plexblocks-button-group--stack-mobile .wp-block,
+  .plexblocks-button-group--stack-mobile .plexblocks-button-item-editor,
+  .plexblocks-button-group--stack-mobile .plexblocks-button-item {
+    width: 100%;
+  }
+}
